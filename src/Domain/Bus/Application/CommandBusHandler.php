@@ -16,7 +16,16 @@ use AsyncAmazonJp\Domain\Bus\Command\CommandHandler;
 class CommandBusHandler implements CommandBus
 {
 
-    public function __construct(private array $handlers = []) {
+    private \WeakMap $handlers;
+
+    public function __construct() {
+        $this->handlers = new \WeakMap();
+    }
+
+    public function subscribe(Command $command) {
+        if ($this->handlers->offsetExists($command)) {
+            $this->handlers[] = $command;
+        }
     }
 
     public function dispatch(Command $command): void

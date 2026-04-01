@@ -2,8 +2,10 @@
 
 namespace AsyncAmazonJp\Context\Order\UI\Controller;
 
+use AsyncAmazonJp\Domain\Bus\Command\CommandBus;
 use AsyncAmazonJp\Infrastructure\Framework\IntranetBaseController;
 use Symfony\Component\HttpFoundation\JsonResponse;
+use Symfony\Component\HttpFoundation\RequestStack;
 
 /**
  *
@@ -15,8 +17,13 @@ use Symfony\Component\HttpFoundation\JsonResponse;
 class OrdersGetController extends IntranetBaseController
 {
 
+    public function __construct(RequestStack $requestStack, CommandBus $bus, private string $cacheDir) {
+        parent::__construct($requestStack, $bus);
+    }
+
     public function __invoke()
     {
+        dd($this->cacheDir);
        return $this->responseJson([
            'Raise Hand!',
        ]);

@@ -2,8 +2,7 @@
 
 namespace AsyncAmazonJp\public;
 
-
-use AsyncAmazonJp\intranet\AsyncAmazonJpKernel;
+use AsyncAmazonJp\AsyncAmazonJpKernel;
 use Symfony\Component\HttpFoundation\Request;
 
 umask(0000);

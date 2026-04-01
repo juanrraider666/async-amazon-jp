@@ -2,6 +2,8 @@
 
 namespace AsyncAmazonJp\Infrastructure\Order\Repository;
 
+use AsyncAmazonJp\Infrastructure\CriteriaDto;
+use AsyncAmazonJp\Infrastructure\Order\Criteria\SearchByUserCriteria;
 use AsyncAmazonJp\Infrastructure\OrmCriteriaInterface;
 use Doctrine\ORM\EntityManager;
 use AsyncAmazonJp\Domain\Model\Basket;
@@ -17,6 +19,9 @@ use AsyncAmazonJp\Infrastructure\PersisterRepository;
  */
 class BasketPersistRepository extends PersisterRepository implements BasketRepository
 {
+    public function __construct(EntityManager $entityManager) {
+        parent::__construct($entityManager);
+    }
 
     public function save(Basket $basket): void
     {
@@ -27,7 +32,15 @@ class BasketPersistRepository extends PersisterRepository implements BasketRepos
 
     public function findByUserId(string $userId): ?Basket
     {
-        return null;
+       $criteria = new SearchByUserCriteria(new CriteriaDto(
+           ['user', 'equals', '12']
+       ));
+
+        return $this->entityManager()->createQueryBuilder()
+            ->addCriteria($criteria)
+            ->getQuery()
+            ->getResult();
+
     }
 
     public function findByCriteria(OrmCriteriaInterface $criteria) {

@@ -16,6 +16,7 @@ use function Lambdish\Phunctional\repeat;
  * @date 10/26/2023
  * @version 1.0.0
  */
+
 class IntranetBaseController extends AbstractController
 {
 

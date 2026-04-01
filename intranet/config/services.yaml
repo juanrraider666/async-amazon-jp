@@ -1,8 +1,18 @@
+parameters:
+    #app.admin_email: '%env(APP_SECRET)%'
+
 services:
+    AsyncAmazonJp\Domain\Bus\Application\CommandBusHandler: ~ #es necesario declarar para inyectar el servicio, esto significa que no tiene parametros ~ osea que trabajara con los parametros por defecto
+
+    #se inyecta este servicio CommandBusHandler cuando la interface es llamada CommandBus con la variable $bus
+    AsyncAmazonJp\Domain\Bus\Command\CommandBus $bus: '@AsyncAmazonJp\Domain\Bus\Application\CommandBusHandler'
+
     _defaults:
       autowire: true
       autoconfigure: true
-      public: false
+      #public: false
+      bind:
+        $cacheDir: 'PPPP'
 
     AsyncAmazonJp\:
       resource: '../../src/'
@@ -10,3 +20,7 @@ services:
     AsyncAmazonJp\UI\Controller\:
       resource: '../../src/*/Order/Controller/'
       tags: [ 'controller.service_arguments' ]
+
+    AsyncAmazonJp\Infrastructure\Framework\IntranetBaseController:
+      # redundant thanks to _defaults, but value is overridable on each service
+        autowire: true
