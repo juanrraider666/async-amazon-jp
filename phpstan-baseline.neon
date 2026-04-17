@@ -1,0 +1,217 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Parameter \#2 \$quantity of class AsyncAmazonJp\\Domain\\Model\\Item constructor expects string, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Application/Order/Command/AddItemToBasketHandler.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\AsyncAmazonJpKernel\:\:getConfigDir\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: src/AsyncAmazonJpKernel.php
+
+		-
+			message: '#^Parameter \$creator of method AsyncAmazonJp\\Context\\Drawing\\Application\\Create\\CreateFromCommandHandler\:\:__construct\(\) has invalid type AsyncAmazonJp\\Context\\Drawing\\Application\\Create\\CourseCreator\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Context/Drawing/Application/Create/CreateFromCommandHandler.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Context\\Drawing\\Application\\Create\\CreateFromCommandHandler\:\:\$creator has unknown class AsyncAmazonJp\\Context\\Drawing\\Application\\Create\\CourseCreator as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Context/Drawing/Application/Create/CreateFromCommandHandler.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Context\\Drawing\\Application\\Create\\CreateFromCommandHandler\:\:\$creator is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/Context/Drawing/Application/Create/CreateFromCommandHandler.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Context\\Order\\UI\\Controller\\OrdersGetController\:\:__invoke\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Context/Order/UI/Controller/OrdersGetController.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: src/Context/Order/UI/Controller/OrdersGetController.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Domain\\Bus\\Application\\CommandBusHandler\:\:subscribe\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Domain/Bus/Application/CommandBusHandler.php
+
+		-
+			message: '#^Offset class\-string\<AsyncAmazonJp\\Domain\\Bus\\Command\\Command\>&literal\-string on WeakMap in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: src/Domain/Bus/Application/CommandBusHandler.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Domain\\Bus\\Application\\CommandBusHandler\:\:\$handlers with generic class WeakMap does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: src/Domain/Bus/Application/CommandBusHandler.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: src/Domain/Bus/Application/CommandBusHandler.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Domain\\Model\\Basket\:\:\$id \(int\|null\) is never assigned int so it can be removed from the property type\.$#'
+			identifier: property.unusedType
+			count: 1
+			path: src/Domain/Model/Basket.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Domain\\Model\\Basket\:\:\$items is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/Domain/Model/Basket.php
+
+		-
+			message: '#^Unsafe usage of new static\(\)\.$#'
+			identifier: new.static
+			count: 1
+			path: src/Domain/ValueObject/Uuid.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\CriteriaDto\:\:__construct\(\) has parameter \$query with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/CriteriaDto.php
+
+		-
+			message: '#^Property AsyncAmazonJp\\Infrastructure\\CriteriaDto\:\:\$query is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/Infrastructure/CriteriaDto.php
+
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Infrastructure/Framework/IntranetBaseController.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Framework\\IntranetBaseController\:\:addFlashFor\(\) has parameter \$messages with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/Framework/IntranetBaseController.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Framework\\IntranetBaseController\:\:responseJson\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/Framework/IntranetBaseController.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardClient\:\:createGiftCard\(\) has parameter \$payload with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardClient.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardClient\:\:createGiftCard\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardClient.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardClient\:\:defaultHeaders\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardClient.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardClient\:\:getGiftCardActivity\(\) has parameter \$payload with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardClient.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardClient\:\:getGiftCardActivity\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardClient.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardMapper\:\:fromCreateGiftCardResponse\(\) has parameter \$response with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardMapper.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\GiftCard\\Provider\\Amazon\\AmazonGiftCardMapper\:\:fromGetGiftCardActivityResponse\(\) has parameter \$response with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Infrastructure/GiftCard/Provider/Amazon/AmazonGiftCardMapper.php
+
+		-
+			message: '#^Binary operation "\." between ''user\.id\='' and AsyncAmazonJp\\Domain\\Model\\User results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: src/Infrastructure/Order/Criteria/SearchByUserCriteria.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Order\\Criteria\\SearchByUserCriteria\:\:and\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/Order/Criteria/SearchByUserCriteria.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Order\\Criteria\\SearchByUserCriteria\:\:orx\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/Order/Criteria/SearchByUserCriteria.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Order\\Criteria\\SearchByUserCriteria\:\:search\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/Order/Criteria/SearchByUserCriteria.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\Order\\Repository\\BasketPersistRepository\:\:findByCriteria\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/Order/Repository/BasketPersistRepository.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\OrmCriteriaInterface\:\:and\(\) invoked with 0 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: src/Infrastructure/Order/Repository/BasketPersistRepository.php
+
+		-
+			message: '#^Parameter \#1 \$criteria of method Doctrine\\ORM\\QueryBuilder\:\:addCriteria\(\) expects Doctrine\\Common\\Collections\\Criteria, AsyncAmazonJp\\Infrastructure\\Order\\Criteria\\SearchByUserCriteria given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Infrastructure/Order/Repository/BasketPersistRepository.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\OrmCriteriaInterface\:\:and\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/OrmCriteriaInterface.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\OrmCriteriaInterface\:\:orx\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/OrmCriteriaInterface.php
+
+		-
+			message: '#^Method AsyncAmazonJp\\Infrastructure\\OrmCriteriaInterface\:\:search\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Infrastructure/OrmCriteriaInterface.php

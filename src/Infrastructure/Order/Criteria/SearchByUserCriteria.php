@@ -16,7 +16,7 @@ use AsyncAmazonJp\Infrastructure\OrmCriteriaInterface;
 class SearchByUserCriteria implements OrmCriteriaInterface {
 
 
-    public function __construct(private CriteriaDto $criteria) {
+    public function __construct(private readonly CriteriaDto $criteria) {
     }
 
     public function search(User $user) {

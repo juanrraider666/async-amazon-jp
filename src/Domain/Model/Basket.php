@@ -14,10 +14,10 @@ use AsyncAmazonJp\Domain\User\UserId;
  */
 class Basket
 {
-    private string $id;
+    private ?int $id = null;
 
-
-    private array $items;
+    /** @var list<Item> */
+    private array $items = [];
 
 
     public function __construct(private readonly UserId $userId, private readonly BasketName $name)
@@ -29,11 +29,15 @@ class Basket
         $this->items[] = $item;
     }
 
+    public function getId(): ?int
+    {
+        return $this->id;
+    }
+
     public function getUserId(): UserId
     {
         return $this->userId;
     }
-
 
     public function getName(): BasketName
     {

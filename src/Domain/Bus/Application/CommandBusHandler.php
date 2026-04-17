@@ -30,12 +30,12 @@ class CommandBusHandler implements CommandBus
 
     public function dispatch(Command $command): void
     {
-        if (!isset($this->handlers[get_class($command)])) {
-            throw new \RuntimeException("No handler registered for " . get_class($command));
+        if (!isset($this->handlers[$command::class])) {
+            throw new \RuntimeException("No handler registered for " . $command::class);
         }
 
         /** @var CommandHandler $handler */
-        $handler = $this->handlers[get_class($command)];
+        $handler = $this->handlers[$command::class];
         dd($handler);
        // $handler->__invoke($command);
     }

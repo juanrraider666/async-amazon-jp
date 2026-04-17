@@ -2,30 +2,33 @@
     "name": "juandiaz/async-amazon-jp",
     "description": "Personal project with amazon gifs",
     "require": {
+        "php": "^8.2",
         "guzzlehttp/guzzle": "^7.8",
         "doctrine/orm": "^2.16",
         "doctrine/migrations": "^3.6",
-
         "lambdish/phunctional": "^2.1",
-
-        "symfony/console": "^6.3",
-        "symfony/uid": "^6.3",
-        "symfony/http-foundation": "^6.3",
+        "symfony/console": "^6.4",
+        "symfony/uid": "^6.4",
+        "symfony/http-foundation": "^6.4",
+        "symfony/http-client": "^6.4",
         "symfony/dependency-injection": "^6.4",
-        "symfony/http-kernel": "^6.3",
-        "symfony/framework-bundle": "^6.3",
-        "symfony/runtime": "^6.3",
-        "symfony/routing": "^6.3",
+        "symfony/http-kernel": "^6.4",
+        "symfony/framework-bundle": "^6.4",
+        "symfony/runtime": "^6.4",
+        "symfony/routing": "^6.4",
         "friendsofsymfony/elastica-bundle": "^6.3",
         "symfony/yaml": "^6.4",
         "symfony/messenger": "^6.4",
         "symfony/flex": "^2.4",
-        "symfony/dotenv": "^6.3",
+        "symfony/dotenv": "^6.4",
         "phpdocumentor/reflection-docblock": "^5.4",
         "phpstan/phpdoc-parser": "^1.28",
-        "symfony/property-access": "^6.3",
-        "symfony/property-info": "^6.3",
-        "symfony/serializer": "^6.3"
+        "symfony/property-access": "^6.4",
+        "symfony/property-info": "^6.4",
+        "symfony/serializer": "^6.4",
+        "jpdiaz/wc-frontend": "dev-master",
+        "symfony/twig-bundle": "^6.4",
+        "symfony/asset": "^6.4"
     },
     "autoload": {
         "psr-4": {
@@ -40,9 +43,26 @@
         }
     ],
     "minimum-stability": "stable",
+    "repositories": [
+        {
+            "type": "package",
+            "package": {
+                "name": "jpdiaz/wc-frontend",
+                "version": "dev-master",
+                "source": {
+                    "url": "https://github.com/jpdiaz663/wc-frontend.git",
+                    "type": "git",
+                    "reference": "master"
+                }
+            }
+        }
+    ],
     "require-dev": {
-        "phpunit/phpunit": "^10.3",
-        "friendsofphp/php-cs-fixer": "^3.48"
+        "phpunit/phpunit": "^10.5",
+        "friendsofphp/php-cs-fixer": "^3.66",
+        "squizlabs/php_codesniffer": "^3.10",
+        "phpstan/phpstan": "^2.1",
+        "rector/rector": "^2.0"
     },
     "config": {
         "allow-plugins": {
@@ -54,6 +74,9 @@
         "auto-scripts": {
             "cache:clear": "symfony-cmd",
             "assets:install %PUBLIC_DIR%": "symfony-cmd"
-        }
+        },
+        "rector": "rector process",
+        "phpstan": "phpstan analyse --memory-limit=512M",
+        "wc-frontend:build": "@php bin/build-wc-frontend.php"
     }
 }

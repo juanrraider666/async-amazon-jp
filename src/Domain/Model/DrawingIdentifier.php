@@ -2,7 +2,7 @@
 
 namespace AsyncAmazonJp\Domain\Model;
 
-use Juandiaz\AsyncAmazonJp\Domain\ValueObject\Uuid;
+use AsyncAmazonJp\Domain\ValueObject\Uuid;
 
 /**
  *

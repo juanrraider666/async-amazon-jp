@@ -17,8 +17,12 @@ services:
     AsyncAmazonJp\:
       resource: '../../src/'
 
-    AsyncAmazonJp\UI\Controller\:
-      resource: '../../src/*/Order/Controller/'
+    AsyncAmazonJp\Context\Order\UI\Controller\:
+      resource: '../../src/Context/Order/UI/Controller/'
+      tags: [ 'controller.service_arguments' ]
+
+    AsyncAmazonJp\Context\GiftCard\UI\Controller\:
+      resource: '../../src/Context/GiftCard/UI/Controller/'
       tags: [ 'controller.service_arguments' ]
 
     AsyncAmazonJp\Infrastructure\Framework\IntranetBaseController:

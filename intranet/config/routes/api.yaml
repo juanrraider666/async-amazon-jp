@@ -3,3 +3,8 @@ order_get:
   controller: AsyncAmazonJp\Context\Order\UI\Controller\OrdersGetController
   defaults: { auth: false }
   methods:  [GET]
+
+giftcard_demo:
+  path: /giftcard/demo
+  controller: AsyncAmazonJp\Context\GiftCard\UI\Controller\GiftCardDemoController
+  methods: [GET]

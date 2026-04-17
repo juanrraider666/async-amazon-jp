@@ -20,7 +20,7 @@ use AsyncAmazonJp\Infrastructure\Order\Repository\BasketPersistRepository;
 class AddItemToBasketHandler implements CommandHandler
 {
 
-    public function __construct(private BasketPersistRepository $basketPersistRepository)
+    public function __construct(private readonly BasketPersistRepository $basketPersistRepository)
     {
     }
 

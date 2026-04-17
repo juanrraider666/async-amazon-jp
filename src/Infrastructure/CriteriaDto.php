@@ -11,7 +11,7 @@ namespace AsyncAmazonJp\Infrastructure;
  */
 class CriteriaDto {
 
-    public function __construct(private array $query) {
+    public function __construct(private readonly array $query) {
     }
 
     public function and(string $query): void {

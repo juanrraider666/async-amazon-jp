@@ -35,7 +35,7 @@ class Uuid implements Stringable
 
     private function assertValidUuid(string $value): void
     {
-        if (Suuid::isValid($value)) {
+        if (!Suuid::isValid($value)) {
             throw new \InvalidArgumentException(sprintf('<%s> does not allow the value <%s>.', static::class, $value));
         }
     }

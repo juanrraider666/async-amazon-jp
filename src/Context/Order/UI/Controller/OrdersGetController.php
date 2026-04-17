@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
 class OrdersGetController extends IntranetBaseController
 {
 
-    public function __construct(RequestStack $requestStack, CommandBus $bus, private string $cacheDir) {
+    public function __construct(RequestStack $requestStack, CommandBus $bus, private readonly string $cacheDir) {
         parent::__construct($requestStack, $bus);
     }
 
